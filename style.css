@@ -1,0 +1,18 @@
+form{
+    border:solid 2px gray;
+    border-radius: 10px;
+    margin:20px;
+    background-color: beige;
+}
+h1{
+   padding:10px;
+    text-align: center;
+}
+.form-field{
+    margin:40px;
+    font-size: 1.2rem
+    font-family:arial;
+}
+div .form-check{
+margin-left: 80px;
+}
